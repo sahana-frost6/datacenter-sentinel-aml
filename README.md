@@ -1,4 +1,5 @@
 # DataCenter Sentinel
+# Live link-`https://datacentertemperatureforecasting-sahana.streamlit.app/`.
 ### Predicting Data Center Server Temperature Using Machine Learning for Early Detection of Overheating Risks
 
 **DataCenter Sentinel** is a standalone **Applied Machine Learning (AML)** prototype built with Python, Scikit-learn, Pandas, Plotly, Joblib, and Streamlit. It monitors simulated server telemetry, predicts next-interval server temperatures using **Random Forest Regression**, identifies overheating risks early, and suggests preventive actions.

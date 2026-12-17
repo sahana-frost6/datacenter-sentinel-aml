@@ -1,0 +1,17 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Large serialized model (auto-trained cleanly by app.py on cloud startup)
+model.pkl
+
+# Archived combined TSA files (kept locally only)
+archive_tsa_version/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
